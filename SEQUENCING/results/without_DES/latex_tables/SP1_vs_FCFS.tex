@@ -1,0 +1,19 @@
+\begin{table}[H]
+  \centering
+  \begin{tabularx}{\textwidth}{crrrrrr}
+    \toprule
+    \textbf{Instance} & \textbf{Storages} & \textbf{Energy (kWh)} & \textbf{Time (s)} & \textbf{$\Delta$E (\%)} & \textbf{$\Delta$T (\%)} & \textbf{Execution time} \\
+    \midrule
+    1 & 12 & 0.01 & 15.54 & -23.88 & -12.02 & 0.11 \\
+    2 & 28 & 0.02 & 44.74 & -32.23 & -21.60 & 0.23 \\
+    3 & 52 & 0.05 & 90.89 & -18.67 & -12.79 & 0.48 \\
+    4 & 76 & 0.09 & 153 & -18.24 & -13.17 & 0.67 \\
+    5 & 53 & 0.03 & 64.72 & -35.61 & -20.39 & 0.46 \\
+    6 & 122 & 0.09 & 174.03 & -19.97 & -14.13 & 1.10 \\
+    7 & 217 & 0.22 & 391.70 & -16.89 & -11.82 & 1.71 \\
+    8 & 314 & 0.35 & 618.86 & -18.86 & -13.99 & 3.16 \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Comparison of energy and time savings of the optimal solution of SP1 compared to the FCFS method, for 10 randomly generated instances. Each instance is characterized by its rack shape and the number of storages performed. The optimal solution consistently shows significant energy savings and time reductions compared to the FCFS method, demonstrating the effectiveness of the SP1 optimization approach in this context.}
+  \label{tab:SP1_vs_FCFS}
+\end{table}

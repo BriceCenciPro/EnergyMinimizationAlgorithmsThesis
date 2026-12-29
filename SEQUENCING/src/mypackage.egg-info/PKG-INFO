@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: mypackage
+Version: 0.1.0
+Summary: Package contenant toutes fonctions et classes pour resoudre le probleme de sequencement
+Author-email: Brice Cenci <bricecenci@gmail.com>
+License: MIT
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: docplex>=2.31.254
+Requires-Dist: matplotlib>=3.10.8
+Requires-Dist: networkx>=3.4.2
+Requires-Dist: numpy>=2.2.6
+Requires-Dist: pandas>=2.3.3
+Requires-Dist: scipy>=1.15.0
+Requires-Dist: tqdm>=4.67.3

@@ -1,0 +1,105 @@
+% Dans le préambule : \usepackage{booktabs,graphicx,multirow}
+\begin{table}[H]
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{ccrccrr}
+    \toprule
+    \textbf{Inst.} & \textbf{\#Retr.} & \textbf{CPU time (s)} & \textbf{\#Stor.} & \textbf{Method} & \textbf{Energy (Wh)} & \textbf{$\Delta$E(\%)} \\
+    \midrule
+    \multirow{4}{*}{1} & \multirow{4}{*}{36} & 0.2 & \multirow{4}{*}{36} & FCFS PDPWTW & 209.0 & 16.1 \\
+     &  & 30.2 &  & State-based & 161.3 & 35.3 \\
+     &  & $< 0.1$ &  & FCFS DC & 182.2 & 26.9 \\
+     &  & 0.3 &  & TP & 154.7 & 37.9 \\
+    \midrule
+    \multirow{4}{*}{2} & \multirow{4}{*}{36} & 0.2 & \multirow{4}{*}{36} & FCFS PDPWTW & 177.1 & 12.3 \\
+     &  & 18.7 &  & State-based & 130.8 & 35.2 \\
+     &  & $< 0.1$ &  & FCFS DC & 146.1 & 27.6 \\
+     &  & 0.4 &  & TP & 125.9 & 37.6 \\
+    \midrule
+    \multirow{4}{*}{3} & \multirow{4}{*}{36} & 0.1 & \multirow{4}{*}{36} & FCFS PDPWTW & 116.6 & 10.3 \\
+     &  & 4.9 &  & State-based & 88.5 & 32.0 \\
+     &  & $< 0.1$ &  & FCFS DC & 95.0 & 27.0 \\
+     &  & 0.6 &  & TP & 85.9 & 34.0 \\
+    \midrule
+    \multirow{4}{*}{4} & \multirow{4}{*}{36} & 0.2 & \multirow{4}{*}{36} & FCFS PDPWTW & 95.2 & 10.6 \\
+     &  & 3.8 &  & State-based & 70.8 & 33.5 \\
+     &  & $< 0.1$ &  & FCFS DC & 77.5 & 27.2 \\
+     &  & 0.7 &  & TP & 69.0 & 35.2 \\
+    \midrule
+    \multirow{4}{*}{5} & \multirow{4}{*}{36} & 0.2 & \multirow{4}{*}{36} & FCFS PDPWTW & 60.9 & 10.6 \\
+     &  & 1.2 &  & State-based & 49.2 & 27.8 \\
+     &  & $< 0.1$ &  & FCFS DC & 51.8 & 23.9 \\
+     &  & 0.8 &  & TP & 48.3 & 29.0 \\
+    \midrule
+    \multirow{4}{*}{6} & \multirow{4}{*}{36} & 0.2 & \multirow{4}{*}{36} & FCFS PDPWTW & 49.0 & 12.3 \\
+     &  & 1.0 &  & State-based & 39.6 & 29.0 \\
+     &  & $< 0.1$ &  & FCFS DC & 41.3 & 26.1 \\
+     &  & 0.9 &  & TP & 39.1 & 29.9 \\
+    \midrule
+    \multirow{4}{*}{7} & \multirow{4}{*}{147} & 0.8 & \multirow{4}{*}{147} & FCFS PDPWTW & 1715.3 & 12.8 \\
+     &  & 1654.9 &  & State-based & 1255.6 & 36.2 \\
+     &  & $< 0.1$ &  & FCFS DC & 1402.7 & 28.7 \\
+     &  & 0.9 &  & TP & 1189.4 & 39.5 \\
+    \midrule
+    \multirow{4}{*}{8} & \multirow{4}{*}{147} & 0.8 & \multirow{4}{*}{147} & FCFS PDPWTW & 1405.6 & 11.3 \\
+     &  & 751.1 &  & State-based & 1014.8 & 36.0 \\
+     &  & $< 0.1$ &  & FCFS DC & 1127.4 & 28.9 \\
+     &  & 0.9 &  & TP & 963.0 & 39.2 \\
+    \midrule
+    \multirow{4}{*}{9} & \multirow{4}{*}{147} & 0.7 & \multirow{4}{*}{147} & FCFS PDPWTW & 933.6 & 7.6 \\
+     &  & 174.5 &  & State-based & 662.2 & 34.5 \\
+     &  & $< 0.1$ &  & FCFS DC & 736.8 & 27.1 \\
+     &  & 1.0 &  & TP & 635.5 & 37.1 \\
+    \midrule
+    \multirow{4}{*}{10} & \multirow{4}{*}{147} & 0.9 & \multirow{4}{*}{147} & FCFS PDPWTW & 762.0 & 6.7 \\
+     &  & 77.0 &  & State-based & 544.3 & 33.4 \\
+     &  & $< 0.1$ &  & FCFS DC & 591.6 & 27.6 \\
+     &  & 1.0 &  & TP & 523.9 & 35.9 \\
+    \midrule
+    \multirow{4}{*}{11} & \multirow{4}{*}{147} & 0.6 & \multirow{4}{*}{147} & FCFS PDPWTW & 494.4 & 6.4 \\
+     &  & 25.5 &  & State-based & 360.6 & 31.7 \\
+     &  & $< 0.1$ &  & FCFS DC & 389.9 & 26.2 \\
+     &  & 1.0 &  & TP & 351.4 & 33.5 \\
+    \midrule
+    \multirow{4}{*}{12} & \multirow{4}{*}{147} & 0.6 & \multirow{4}{*}{147} & FCFS PDPWTW & 398.4 & 7.0 \\
+     &  & 13.5 &  & State-based & 295.8 & 31.0 \\
+     &  & $< 0.1$ &  & FCFS DC & 317.6 & 25.9 \\
+     &  & 1.1 &  & TP & 289.4 & 32.5 \\
+    \midrule
+    \multirow{4}{*}{13} & \multirow{4}{*}{331} & 1.4 & \multirow{4}{*}{331} & FCFS PDPWTW & 5856.3 & 13.4 \\
+     &  & 24112.7 &  & State-based & 4357.7 & 35.6 \\
+     &  & $< 0.1$ &  & FCFS DC & 4787.2 & 29.2 \\
+     &  & 0.9 &  & TP & 4187.1 & 38.1 \\
+    \midrule
+    \multirow{4}{*}{14} & \multirow{4}{*}{331} & 1.4 & \multirow{4}{*}{331} & FCFS PDPWTW & 4853.8 & 10.6 \\
+     &  & 8808.5 &  & State-based & 3524.8 & 35.1 \\
+     &  & $< 0.1$ &  & FCFS DC & 3880.8 & 28.5 \\
+     &  & 1.1 &  & TP & 3389.8 & 37.6 \\
+    \midrule
+    \multirow{4}{*}{15} & \multirow{4}{*}{331} & 1.3 & \multirow{4}{*}{331} & FCFS PDPWTW & 3199.8 & 6.8 \\
+     &  & 1333.7 &  & State-based & 2269.9 & 33.9 \\
+     &  & $< 0.1$ &  & FCFS DC & 2477.5 & 27.8 \\
+     &  & 1.0 &  & TP & 2194.9 & 36.0 \\
+    \midrule
+    \multirow{4}{*}{16} & \multirow{4}{*}{331} & 1.3 & \multirow{4}{*}{331} & FCFS PDPWTW & 2610.4 & 5.7 \\
+     &  & 586.1 &  & State-based & 1835.0 & 33.7 \\
+     &  & $< 0.1$ &  & FCFS DC & 2006.2 & 27.5 \\
+     &  & 1.1 &  & TP & 1777.7 & 35.8 \\
+    \midrule
+    \multirow{4}{*}{17} & \multirow{4}{*}{331} & 1.2 & \multirow{4}{*}{331} & FCFS PDPWTW & 1683.3 & 4.7 \\
+     &  & 134.8 &  & State-based & 1204.1 & 31.8 \\
+     &  & $< 0.1$ &  & FCFS DC & 1305.0 & 26.1 \\
+     &  & 1.2 &  & TP & 1174.7 & 33.5 \\
+    \midrule
+    \multirow{4}{*}{18} & \multirow{4}{*}{331} & 1.3 & \multirow{4}{*}{331} & FCFS PDPWTW & 1363.7 & 4.8 \\
+     &  & 71.1 &  & State-based & 987.3 & 31.1 \\
+     &  & $< 0.1$ &  & FCFS DC & 1059.4 & 26.1 \\
+     &  & 1.3 &  & TP & 965.0 & 32.6 \\
+    \bottomrule
+  \end{tabular}
+  }
+  \caption{Mean SP2 energy and time gaps relative to FCFS SC for each method.}
+  \label{tab: PART E SP2_vs_FCFS}
+\end{table}

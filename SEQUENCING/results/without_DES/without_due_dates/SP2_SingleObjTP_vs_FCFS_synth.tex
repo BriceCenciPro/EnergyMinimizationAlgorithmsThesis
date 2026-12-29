@@ -1,0 +1,30 @@
+\begin{table}[H]
+  \centering
+  \begin{tabularx}{\textwidth}{llrrrrrrrrr}
+    \toprule
+    \multirow{2}{*}{\textbf{Size}} & \multirow{2}{*}{\textbf{Method}} & \multicolumn{3}{c}{\textbf{CPU time (s)}} & \multicolumn{3}{c}{\textbf{Energy (Wh)}} & \multicolumn{3}{c}{\textbf{$\Delta$E (\%)}} \\
+    \cmidrule(lr){3-5} \cmidrule(lr){6-8} \cmidrule(lr){9-11}
+     &  & \textbf{Mean} & \textbf{Min} & \textbf{Max} & \textbf{Mean} & \textbf{Min} & \textbf{Max} & \textbf{Mean} & \textbf{Min} & \textbf{Max} \\
+    \midrule
+    \multirow{5}{*}{Small} & SC & $<0.1$ & $<0.1$ & $<0.1$ & 135.2 & 55.8 & 249.1 & -- & -- & -- \\
+     & DC & $<0.1$ & $<0.1$ & $<0.1$ & 99.0 & 41.3 & 182.2 & 26.5 & 23.9 & 27.6 \\
+     & Savoye & 0.2 & 0.1 & 0.2 & 118.0 & 49.0 & 209.0 & 12.0 & 10.3 & 16.1 \\
+     & State-based & 10.0 & 1.0 & 30.2 & 90.0 & 39.6 & 161.3 & 32.1 & 27.8 & 35.3 \\
+     & TP & 0.6 & 0.3 & 0.9 & 87.2 & 39.1 & 154.7 & 33.9 & 29.0 & 37.9 \\
+    \midrule
+    \multirow{5}{*}{Medium} & SC & $<0.1$ & $<0.1$ & 0.1 & 1055.8 & 428.6 & 1966.6 & -- & -- & -- \\
+     & DC & $<0.1$ & $<0.1$ & $<0.1$ & 761.0 & 317.6 & 1402.7 & 27.4 & 25.9 & 28.9 \\
+     & Savoye & 0.7 & 0.6 & 0.9 & 951.6 & 398.4 & 1715.3 & 8.6 & 6.4 & 12.8 \\
+     & State-based & 449.4 & 13.5 & 1654.9 & 688.9 & 295.8 & 1255.6 & 33.8 & 31.0 & 36.2 \\
+     & TP & 1.0 & 0.9 & 1.1 & 658.8 & 289.4 & 1189.4 & 36.3 & 32.5 & 39.5 \\
+    \midrule
+    \multirow{5}{*}{Large} & SC & 0.1 & $<0.1$ & 0.1 & 3598.5 & 1432.8 & 6764.1 & -- & -- & -- \\
+     & DC & $<0.1$ & $<0.1$ & 0.1 & 2586.0 & 1059.4 & 4787.2 & 27.5 & 26.1 & 29.2 \\
+     & Savoye & 1.3 & 1.2 & 1.4 & 3261.2 & 1363.7 & 5856.3 & 7.7 & 4.7 & 13.4 \\
+     & State-based & 5841.2 & 71.1 & 24112.7 & 2363.1 & 987.3 & 4357.7 & 33.5 & 31.1 & 35.6 \\
+     & TP & 1.1 & 0.9 & 1.3 & 2281.5 & 965.0 & 4187.1 & 35.6 & 32.6 & 38.1 \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Mean, minimum and maximum energy, energy variation ($\Delta$E) relative to FCFS SC and CPU time per instance class.}
+  \label{tab:TP_vs_FCFS_classes}
+\end{table}

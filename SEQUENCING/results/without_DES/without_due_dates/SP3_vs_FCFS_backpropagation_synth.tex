@@ -1,0 +1,21 @@
+\begin{table}[H]
+  \centering
+  \begin{tabularx}{\textwidth}{llrrrrrrrrr}
+    \toprule
+    \multirow{2}{*}{\textbf{Class}} & \multirow{2}{*}{\textbf{Method}} & \multicolumn{3}{c}{\textbf{CPU time (s)}} & \multicolumn{3}{c}{\textbf{Energy (Wh)}} & \multicolumn{3}{c}{\textbf{$\Delta$E (\%)}} \\
+    \cmidrule(lr){3-5} \cmidrule(lr){6-8} \cmidrule(lr){9-11}
+     &  & \textbf{Mean} & \textbf{Min} & \textbf{Max} & \textbf{Mean} & \textbf{Min} & \textbf{Max} & \textbf{Mean} & \textbf{Min} & \textbf{Max} \\
+    \midrule
+    \multirow{2}{*}{Small} & FCFS & $<0.01$ & $<0.01$ & $<0.01$ & 45.38 & 12.72 & 72.40 & \multirow{2}{*}{51.50} & \multirow{2}{*}{43.16} & \multirow{2}{*}{57.02} \\
+     & DMH & 5.75 & 4.40 & 6.81 & 21.30 & 7.23 & 34.67 &  &  &  \\
+    \midrule
+    \multirow{2}{*}{Medium} & FCFS & $<0.01$ & $<0.01$ & $<0.01$ & 247.91 & 123.06 & 380.71 & \multirow{2}{*}{59.42} & \multirow{2}{*}{49.86} & \multirow{2}{*}{64.77} \\
+     & DMH & 123.02 & 98.50 & 159.41 & 96.95 & 61.70 & 134.14 &  &  &  \\
+    \midrule
+    \multirow{2}{*}{Large} & FCFS & $<0.01$ & $<0.01$ & $<0.01$ & 648.26 & 380.99 & 1045.04 & \multirow{2}{*}{63.68} & \multirow{2}{*}{55.56} & \multirow{2}{*}{71.93} \\
+     & DMH & 692.85 & 352.67 & 1172.93 & 226.22 & 169.31 & 293.31 &  &  &  \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Mean, minimum and maximum energy, energy variation ($\Delta$E) relative to FCFS and CPU time per instance class.}
+  \label{tab:DMH_vs_FCFS_classes}
+\end{table}

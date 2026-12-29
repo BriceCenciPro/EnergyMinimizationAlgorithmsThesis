@@ -1,0 +1,58 @@
+% Dans le préambule : \usepackage{multirow}
+\begin{table}[H]
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabularx}{\textwidth}{cccrrr}
+    \toprule
+    \textbf{Instance} & \textbf{Retrievals} & \textbf{Method} & \textbf{Total Energy (Wh)} & \textbf{Energy savings (\%)} & \textbf{CPU time (s)} \\
+    \midrule
+    \multirow{2}{*}{1} & \multirow{2}{*}{36} & FCFS & 17.9 & 0 & $<0.1$ \\
+     &  & DMH & 9.4 & 47.68 & 4.40 \\
+    \midrule
+    \multirow{2}{*}{2} & \multirow{2}{*}{36} & FCFS & 28.8 & 0 & $<0.1$ \\
+     &  & DMH & 15.4 & 46.28 & 5.20 \\
+    \midrule
+    \multirow{2}{*}{3} & \multirow{2}{*}{36} & FCFS & 38.1 & 0 & $<0.1$ \\
+     &  & DMH & 18.5 & 51.52 & 5.75 \\
+    \midrule
+    \multirow{2}{*}{4} & \multirow{2}{*}{36} & FCFS & 47.0 & 0 & $<0.1$ \\
+     &  & DMH & 22.4 & 52.39 & 6.03 \\
+    \midrule
+    \multirow{2}{*}{5} & \multirow{2}{*}{36} & FCFS & 52.1 & 0 & $<0.1$ \\
+     &  & DMH & 22.9 & 56.01 & 5.52 \\
+    \midrule
+    \multirow{2}{*}{6} & \multirow{2}{*}{147} & FCFS & 150.6 & 0 & $<0.1$ \\
+     &  & DMH & 70.8 & 52.96 & 111.73 \\
+    \midrule
+    \multirow{2}{*}{7} & \multirow{2}{*}{147} & FCFS & 189.2 & 0 & $<0.1$ \\
+     &  & DMH & 83.7 & 55.74 & 125.95 \\
+    \midrule
+    \multirow{2}{*}{8} & \multirow{2}{*}{147} & FCFS & 212.6 & 0 & $<0.1$ \\
+     &  & DMH & 89.0 & 58.15 & 152.54 \\
+    \midrule
+    \multirow{2}{*}{9} & \multirow{2}{*}{147} & FCFS & 243.6 & 0 & $<0.1$ \\
+     &  & DMH & 96.5 & 60.40 & 159.41 \\
+    \midrule
+    \multirow{2}{*}{10} & \multirow{2}{*}{147} & FCFS & 260.2 & 0 & $<0.1$ \\
+     &  & DMH & 99.9 & 61.62 & 146.34 \\
+    \midrule
+    \multirow{2}{*}{11} & \multirow{2}{*}{331} & FCFS & 424.7 & 0 & $<0.1$ \\
+     &  & DMH & 184.1 & 56.66 & 643.19 \\
+    \midrule
+    \multirow{2}{*}{12} & \multirow{2}{*}{331} & FCFS & 509.1 & 0 & $<0.1$ \\
+     &  & DMH & 202.9 & 60.15 & 577.17 \\
+    \midrule
+    \multirow{2}{*}{13} & \multirow{2}{*}{331} & FCFS & 547.7 & 0 & $<0.1$ \\
+     &  & DMH & 211.0 & 61.48 & 590.89 \\
+    \midrule
+    \multirow{2}{*}{14} & \multirow{2}{*}{331} & FCFS & 618.3 & 0 & $<0.1$ \\
+     &  & DMH & 223.4 & 63.86 & 629.44 \\
+    \midrule
+    \multirow{2}{*}{15} & \multirow{2}{*}{331} & FCFS & 653.7 & 0 & $<0.1$ \\
+     &  & DMH & 227.9 & 65.14 & 652.01 \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Mean SP3 energy savings of DMH relative to FCFS.}
+  \label{tab:SP3_vs_FCFS_backpropagation}
+\end{table}

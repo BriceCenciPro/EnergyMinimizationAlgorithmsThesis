@@ -1,0 +1,9 @@
+# Minimal requirements for sim_energy_consumption_elevator
+numpy>=1.25.0
+pandas>=2.2.0
+matplotlib>=3.8.0
+scipy>=1.11.0
+tqdm>=4.66.0
+openpyxl>=3.1.0
+# Optional but helpful for development
+# numba>=0.59.0

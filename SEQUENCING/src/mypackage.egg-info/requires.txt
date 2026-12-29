@@ -1,0 +1,7 @@
+docplex>=2.31.254
+matplotlib>=3.10.8
+networkx>=3.4.2
+numpy>=2.2.6
+pandas>=2.3.3
+scipy>=1.15.0
+tqdm>=4.67.3

@@ -1,0 +1,463 @@
+% Dans le préambule : \usepackage{multirow}
+\begin{table}[H]
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabularx}{\textwidth}{ccccrrr}
+    \toprule
+    \textbf{Instance} & \textbf{Replication} & \textbf{Retrievals} & \textbf{Method} & \textbf{Total Energy (Wh)} & \textbf{Energy savings (\%)} & \textbf{CPU time (s)} \\
+    \midrule
+    \multirow{2}{*}{2} & \multirow{2}{*}{1} & \multirow{2}{*}{36} & FCFS & 20.7 & 0 & $<0.1$ \\
+     &  &  & DMH & 10.5 & 49.47 & 4.14 \\
+    \midrule
+    \multirow{2}{*}{2} & \multirow{2}{*}{2} & \multirow{2}{*}{36} & FCFS & 13.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 8.4 & 39.21 & 3.88 \\
+    \midrule
+    \multirow{2}{*}{2} & \multirow{2}{*}{3} & \multirow{2}{*}{36} & FCFS & 24.6 & 0 & $<0.1$ \\
+     &  &  & DMH & 10.0 & 59.28 & 4.08 \\
+    \midrule
+    \multirow{2}{*}{2} & \multirow{2}{*}{4} & \multirow{2}{*}{36} & FCFS & 15.7 & 0 & $<0.1$ \\
+     &  &  & DMH & 9.3 & 41.13 & 5.19 \\
+    \midrule
+    \multirow{2}{*}{2} & \multirow{2}{*}{5} & \multirow{2}{*}{36} & FCFS & 17.8 & 0 & $<0.1$ \\
+     &  &  & DMH & 10.1 & 43.41 & 4.91 \\
+    \midrule
+    \multirow{2}{*}{2} & \multirow{2}{*}{6} & \multirow{2}{*}{36} & FCFS & 15.2 & 0 & $<0.1$ \\
+     &  &  & DMH & 9.1 & 39.99 & 4.22 \\
+    \midrule
+    \multirow{2}{*}{2} & \multirow{2}{*}{7} & \multirow{2}{*}{36} & FCFS & 17.0 & 0 & $<0.1$ \\
+     &  &  & DMH & 9.2 & 45.76 & 4.19 \\
+    \midrule
+    \multirow{2}{*}{2} & \multirow{2}{*}{8} & \multirow{2}{*}{36} & FCFS & 18.7 & 0 & $<0.1$ \\
+     &  &  & DMH & 9.6 & 48.56 & 4.17 \\
+    \midrule
+    \multirow{2}{*}{2} & \multirow{2}{*}{9} & \multirow{2}{*}{36} & FCFS & 18.2 & 0 & $<0.1$ \\
+     &  &  & DMH & 8.3 & 54.56 & 5.11 \\
+    \midrule
+    \multirow{2}{*}{2} & \multirow{2}{*}{10} & \multirow{2}{*}{36} & FCFS & 17.0 & 0 & $<0.1$ \\
+     &  &  & DMH & 9.1 & 46.58 & 4.12 \\
+    \midrule
+    \multirow{2}{*}{3} & \multirow{2}{*}{1} & \multirow{2}{*}{36} & FCFS & 27.6 & 0 & $<0.1$ \\
+     &  &  & DMH & 13.6 & 50.67 & 5.44 \\
+    \midrule
+    \multirow{2}{*}{3} & \multirow{2}{*}{2} & \multirow{2}{*}{36} & FCFS & 29.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 14.9 & 48.91 & 5.03 \\
+    \midrule
+    \multirow{2}{*}{3} & \multirow{2}{*}{3} & \multirow{2}{*}{36} & FCFS & 30.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 15.5 & 48.65 & 5.09 \\
+    \midrule
+    \multirow{2}{*}{3} & \multirow{2}{*}{4} & \multirow{2}{*}{36} & FCFS & 26.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 14.0 & 47.72 & 4.36 \\
+    \midrule
+    \multirow{2}{*}{3} & \multirow{2}{*}{5} & \multirow{2}{*}{36} & FCFS & 28.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 16.6 & 42.72 & 4.95 \\
+    \midrule
+    \multirow{2}{*}{3} & \multirow{2}{*}{6} & \multirow{2}{*}{36} & FCFS & 33.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 18.3 & 44.78 & 4.72 \\
+    \midrule
+    \multirow{2}{*}{3} & \multirow{2}{*}{7} & \multirow{2}{*}{36} & FCFS & 23.3 & 0 & $<0.1$ \\
+     &  &  & DMH & 16.0 & 31.31 & 5.72 \\
+    \midrule
+    \multirow{2}{*}{3} & \multirow{2}{*}{8} & \multirow{2}{*}{36} & FCFS & 27.3 & 0 & $<0.1$ \\
+     &  &  & DMH & 16.3 & 40.50 & 4.84 \\
+    \midrule
+    \multirow{2}{*}{3} & \multirow{2}{*}{9} & \multirow{2}{*}{36} & FCFS & 30.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 14.6 & 51.49 & 6.14 \\
+    \midrule
+    \multirow{2}{*}{3} & \multirow{2}{*}{10} & \multirow{2}{*}{36} & FCFS & 31.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 14.7 & 52.56 & 5.66 \\
+    \midrule
+    \multirow{2}{*}{4} & \multirow{2}{*}{1} & \multirow{2}{*}{36} & FCFS & 32.2 & 0 & $<0.1$ \\
+     &  &  & DMH & 17.5 & 45.44 & 6.34 \\
+    \midrule
+    \multirow{2}{*}{4} & \multirow{2}{*}{2} & \multirow{2}{*}{36} & FCFS & 35.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 19.5 & 44.41 & 5.95 \\
+    \midrule
+    \multirow{2}{*}{4} & \multirow{2}{*}{3} & \multirow{2}{*}{36} & FCFS & 36.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 19.3 & 47.02 & 5.97 \\
+    \midrule
+    \multirow{2}{*}{4} & \multirow{2}{*}{4} & \multirow{2}{*}{36} & FCFS & 44.7 & 0 & $<0.1$ \\
+     &  &  & DMH & 20.2 & 54.69 & 5.30 \\
+    \midrule
+    \multirow{2}{*}{4} & \multirow{2}{*}{5} & \multirow{2}{*}{36} & FCFS & 41.2 & 0 & $<0.1$ \\
+     &  &  & DMH & 18.4 & 55.46 & 6.75 \\
+    \midrule
+    \multirow{2}{*}{4} & \multirow{2}{*}{6} & \multirow{2}{*}{36} & FCFS & 41.6 & 0 & $<0.1$ \\
+     &  &  & DMH & 17.9 & 56.95 & 5.22 \\
+    \midrule
+    \multirow{2}{*}{4} & \multirow{2}{*}{7} & \multirow{2}{*}{36} & FCFS & 38.3 & 0 & $<0.1$ \\
+     &  &  & DMH & 18.3 & 52.18 & 6.64 \\
+    \midrule
+    \multirow{2}{*}{4} & \multirow{2}{*}{8} & \multirow{2}{*}{36} & FCFS & 39.6 & 0 & $<0.1$ \\
+     &  &  & DMH & 21.1 & 46.83 & 5.56 \\
+    \midrule
+    \multirow{2}{*}{4} & \multirow{2}{*}{9} & \multirow{2}{*}{36} & FCFS & 34.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 14.6 & 57.61 & 4.78 \\
+    \midrule
+    \multirow{2}{*}{4} & \multirow{2}{*}{10} & \multirow{2}{*}{36} & FCFS & 36.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 17.6 & 52.29 & 5.02 \\
+    \midrule
+    \multirow{2}{*}{5} & \multirow{2}{*}{1} & \multirow{2}{*}{36} & FCFS & 50.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 23.4 & 53.62 & 5.53 \\
+    \midrule
+    \multirow{2}{*}{5} & \multirow{2}{*}{2} & \multirow{2}{*}{36} & FCFS & 46.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 23.9 & 48.14 & 5.20 \\
+    \midrule
+    \multirow{2}{*}{5} & \multirow{2}{*}{3} & \multirow{2}{*}{36} & FCFS & 48.4 & 0 & $<0.1$ \\
+     &  &  & DMH & 20.3 & 58.06 & 6.31 \\
+    \midrule
+    \multirow{2}{*}{5} & \multirow{2}{*}{4} & \multirow{2}{*}{36} & FCFS & 44.7 & 0 & $<0.1$ \\
+     &  &  & DMH & 21.0 & 53.09 & 6.31 \\
+    \midrule
+    \multirow{2}{*}{5} & \multirow{2}{*}{5} & \multirow{2}{*}{36} & FCFS & 48.8 & 0 & $<0.1$ \\
+     &  &  & DMH & 22.0 & 54.96 & 6.36 \\
+    \midrule
+    \multirow{2}{*}{5} & \multirow{2}{*}{6} & \multirow{2}{*}{36} & FCFS & 49.2 & 0 & $<0.1$ \\
+     &  &  & DMH & 21.1 & 57.05 & 6.11 \\
+    \midrule
+    \multirow{2}{*}{5} & \multirow{2}{*}{7} & \multirow{2}{*}{36} & FCFS & 46.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 22.4 & 51.34 & 6.44 \\
+    \midrule
+    \multirow{2}{*}{5} & \multirow{2}{*}{8} & \multirow{2}{*}{36} & FCFS & 45.8 & 0 & $<0.1$ \\
+     &  &  & DMH & 22.6 & 50.62 & 6.58 \\
+    \midrule
+    \multirow{2}{*}{5} & \multirow{2}{*}{9} & \multirow{2}{*}{36} & FCFS & 49.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 23.0 & 53.10 & 5.77 \\
+    \midrule
+    \multirow{2}{*}{5} & \multirow{2}{*}{10} & \multirow{2}{*}{36} & FCFS & 40.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 23.8 & 41.78 & 5.72 \\
+    \midrule
+    \multirow{2}{*}{6} & \multirow{2}{*}{1} & \multirow{2}{*}{36} & FCFS & 49.3 & 0 & $<0.1$ \\
+     &  &  & DMH & 24.6 & 50.12 & 5.94 \\
+    \midrule
+    \multirow{2}{*}{6} & \multirow{2}{*}{2} & \multirow{2}{*}{36} & FCFS & 52.6 & 0 & $<0.1$ \\
+     &  &  & DMH & 23.4 & 55.48 & 5.52 \\
+    \midrule
+    \multirow{2}{*}{6} & \multirow{2}{*}{3} & \multirow{2}{*}{36} & FCFS & 47.0 & 0 & $<0.1$ \\
+     &  &  & DMH & 22.5 & 52.12 & 5.61 \\
+    \midrule
+    \multirow{2}{*}{6} & \multirow{2}{*}{4} & \multirow{2}{*}{36} & FCFS & 54.4 & 0 & $<0.1$ \\
+     &  &  & DMH & 25.6 & 52.97 & 6.50 \\
+    \midrule
+    \multirow{2}{*}{6} & \multirow{2}{*}{5} & \multirow{2}{*}{36} & FCFS & 60.8 & 0 & $<0.1$ \\
+     &  &  & DMH & 22.0 & 63.89 & 5.39 \\
+    \midrule
+    \multirow{2}{*}{6} & \multirow{2}{*}{6} & \multirow{2}{*}{36} & FCFS & 47.4 & 0 & $<0.1$ \\
+     &  &  & DMH & 21.0 & 55.73 & 4.91 \\
+    \midrule
+    \multirow{2}{*}{6} & \multirow{2}{*}{7} & \multirow{2}{*}{36} & FCFS & 54.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 21.5 & 60.55 & 4.19 \\
+    \midrule
+    \multirow{2}{*}{6} & \multirow{2}{*}{8} & \multirow{2}{*}{36} & FCFS & 50.7 & 0 & $<0.1$ \\
+     &  &  & DMH & 24.9 & 50.90 & 5.23 \\
+    \midrule
+    \multirow{2}{*}{6} & \multirow{2}{*}{9} & \multirow{2}{*}{36} & FCFS & 53.2 & 0 & $<0.1$ \\
+     &  &  & DMH & 21.4 & 59.69 & 6.05 \\
+    \midrule
+    \multirow{2}{*}{6} & \multirow{2}{*}{10} & \multirow{2}{*}{36} & FCFS & 51.4 & 0 & $<0.1$ \\
+     &  &  & DMH & 22.5 & 56.30 & 5.84 \\
+    \midrule
+    \multirow{2}{*}{12} & \multirow{2}{*}{1} & \multirow{2}{*}{147} & FCFS & 146.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 67.6 & 53.90 & 110.77 \\
+    \midrule
+    \multirow{2}{*}{12} & \multirow{2}{*}{2} & \multirow{2}{*}{147} & FCFS & 138.2 & 0 & $<0.1$ \\
+     &  &  & DMH & 73.1 & 47.07 & 110.56 \\
+    \midrule
+    \multirow{2}{*}{12} & \multirow{2}{*}{3} & \multirow{2}{*}{147} & FCFS & 144.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 70.1 & 51.49 & 110.56 \\
+    \midrule
+    \multirow{2}{*}{12} & \multirow{2}{*}{4} & \multirow{2}{*}{147} & FCFS & 161.2 & 0 & $<0.1$ \\
+     &  &  & DMH & 71.2 & 55.80 & 113.42 \\
+    \midrule
+    \multirow{2}{*}{12} & \multirow{2}{*}{5} & \multirow{2}{*}{147} & FCFS & 152.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 73.0 & 51.99 & 115.64 \\
+    \midrule
+    \multirow{2}{*}{12} & \multirow{2}{*}{6} & \multirow{2}{*}{147} & FCFS & 158.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 71.0 & 55.07 & 113.33 \\
+    \midrule
+    \multirow{2}{*}{12} & \multirow{2}{*}{7} & \multirow{2}{*}{147} & FCFS & 139.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 68.3 & 51.16 & 121.06 \\
+    \midrule
+    \multirow{2}{*}{12} & \multirow{2}{*}{8} & \multirow{2}{*}{147} & FCFS & 154.3 & 0 & $<0.1$ \\
+     &  &  & DMH & 72.4 & 53.07 & 117.20 \\
+    \midrule
+    \multirow{2}{*}{12} & \multirow{2}{*}{9} & \multirow{2}{*}{147} & FCFS & 154.2 & 0 & $<0.1$ \\
+     &  &  & DMH & 68.8 & 55.40 & 112.20 \\
+    \midrule
+    \multirow{2}{*}{12} & \multirow{2}{*}{10} & \multirow{2}{*}{147} & FCFS & 156.8 & 0 & $<0.1$ \\
+     &  &  & DMH & 72.7 & 53.64 & 92.55 \\
+    \midrule
+    \multirow{2}{*}{13} & \multirow{2}{*}{1} & \multirow{2}{*}{147} & FCFS & 192.7 & 0 & $<0.1$ \\
+     &  &  & DMH & 84.8 & 56.02 & 113.09 \\
+    \midrule
+    \multirow{2}{*}{13} & \multirow{2}{*}{2} & \multirow{2}{*}{147} & FCFS & 182.0 & 0 & $<0.1$ \\
+     &  &  & DMH & 84.8 & 53.41 & 108.50 \\
+    \midrule
+    \multirow{2}{*}{13} & \multirow{2}{*}{3} & \multirow{2}{*}{147} & FCFS & 176.0 & 0 & $<0.1$ \\
+     &  &  & DMH & 84.6 & 51.92 & 120.38 \\
+    \midrule
+    \multirow{2}{*}{13} & \multirow{2}{*}{4} & \multirow{2}{*}{147} & FCFS & 210.4 & 0 & $<0.1$ \\
+     &  &  & DMH & 84.0 & 60.07 & 115.27 \\
+    \midrule
+    \multirow{2}{*}{13} & \multirow{2}{*}{5} & \multirow{2}{*}{147} & FCFS & 188.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 84.6 & 55.04 & 107.52 \\
+    \midrule
+    \multirow{2}{*}{13} & \multirow{2}{*}{6} & \multirow{2}{*}{147} & FCFS & 190.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 80.7 & 57.74 & 123.41 \\
+    \midrule
+    \multirow{2}{*}{13} & \multirow{2}{*}{7} & \multirow{2}{*}{147} & FCFS & 191.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 86.3 & 54.96 & 147.11 \\
+    \midrule
+    \multirow{2}{*}{13} & \multirow{2}{*}{8} & \multirow{2}{*}{147} & FCFS & 182.2 & 0 & $<0.1$ \\
+     &  &  & DMH & 85.2 & 53.21 & 115.08 \\
+    \midrule
+    \multirow{2}{*}{13} & \multirow{2}{*}{9} & \multirow{2}{*}{147} & FCFS & 196.6 & 0 & $<0.1$ \\
+     &  &  & DMH & 84.0 & 57.29 & 160.67 \\
+    \midrule
+    \multirow{2}{*}{13} & \multirow{2}{*}{10} & \multirow{2}{*}{147} & FCFS & 181.0 & 0 & $<0.1$ \\
+     &  &  & DMH & 78.3 & 56.74 & 148.45 \\
+    \midrule
+    \multirow{2}{*}{14} & \multirow{2}{*}{1} & \multirow{2}{*}{147} & FCFS & 217.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 87.8 & 59.68 & 151.64 \\
+    \midrule
+    \multirow{2}{*}{14} & \multirow{2}{*}{2} & \multirow{2}{*}{147} & FCFS & 204.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 89.9 & 56.11 & 152.44 \\
+    \midrule
+    \multirow{2}{*}{14} & \multirow{2}{*}{3} & \multirow{2}{*}{147} & FCFS & 205.4 & 0 & $<0.1$ \\
+     &  &  & DMH & 87.9 & 57.21 & 149.86 \\
+    \midrule
+    \multirow{2}{*}{14} & \multirow{2}{*}{4} & \multirow{2}{*}{147} & FCFS & 208.8 & 0 & $<0.1$ \\
+     &  &  & DMH & 91.7 & 56.10 & 151.80 \\
+    \midrule
+    \multirow{2}{*}{14} & \multirow{2}{*}{5} & \multirow{2}{*}{147} & FCFS & 204.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 88.9 & 56.51 & 152.16 \\
+    \midrule
+    \multirow{2}{*}{14} & \multirow{2}{*}{6} & \multirow{2}{*}{147} & FCFS & 214.3 & 0 & $<0.1$ \\
+     &  &  & DMH & 87.4 & 59.23 & 151.30 \\
+    \midrule
+    \multirow{2}{*}{14} & \multirow{2}{*}{7} & \multirow{2}{*}{147} & FCFS & 218.7 & 0 & $<0.1$ \\
+     &  &  & DMH & 86.7 & 60.36 & 152.36 \\
+    \midrule
+    \multirow{2}{*}{14} & \multirow{2}{*}{8} & \multirow{2}{*}{147} & FCFS & 208.4 & 0 & $<0.1$ \\
+     &  &  & DMH & 90.0 & 56.81 & 156.48 \\
+    \midrule
+    \multirow{2}{*}{14} & \multirow{2}{*}{9} & \multirow{2}{*}{147} & FCFS & 222.3 & 0 & $<0.1$ \\
+     &  &  & DMH & 90.0 & 59.52 & 153.78 \\
+    \midrule
+    \multirow{2}{*}{14} & \multirow{2}{*}{10} & \multirow{2}{*}{147} & FCFS & 220.8 & 0 & $<0.1$ \\
+     &  &  & DMH & 89.5 & 59.47 & 153.62 \\
+    \midrule
+    \multirow{2}{*}{15} & \multirow{2}{*}{1} & \multirow{2}{*}{147} & FCFS & 257.3 & 0 & $<0.1$ \\
+     &  &  & DMH & 94.8 & 63.17 & 159.09 \\
+    \midrule
+    \multirow{2}{*}{15} & \multirow{2}{*}{2} & \multirow{2}{*}{147} & FCFS & 240.4 & 0 & $<0.1$ \\
+     &  &  & DMH & 97.9 & 59.29 & 156.44 \\
+    \midrule
+    \multirow{2}{*}{15} & \multirow{2}{*}{3} & \multirow{2}{*}{147} & FCFS & 246.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 96.5 & 60.91 & 160.28 \\
+    \midrule
+    \multirow{2}{*}{15} & \multirow{2}{*}{4} & \multirow{2}{*}{147} & FCFS & 243.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 94.8 & 61.14 & 149.09 \\
+    \midrule
+    \multirow{2}{*}{15} & \multirow{2}{*}{5} & \multirow{2}{*}{147} & FCFS & 228.3 & 0 & $<0.1$ \\
+     &  &  & DMH & 96.7 & 57.64 & 158.03 \\
+    \midrule
+    \multirow{2}{*}{15} & \multirow{2}{*}{6} & \multirow{2}{*}{147} & FCFS & 250.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 99.1 & 60.46 & 157.61 \\
+    \midrule
+    \multirow{2}{*}{15} & \multirow{2}{*}{7} & \multirow{2}{*}{147} & FCFS & 247.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 96.9 & 60.92 & 164.61 \\
+    \midrule
+    \multirow{2}{*}{15} & \multirow{2}{*}{8} & \multirow{2}{*}{147} & FCFS & 257.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 98.7 & 61.73 & 159.61 \\
+    \midrule
+    \multirow{2}{*}{15} & \multirow{2}{*}{9} & \multirow{2}{*}{147} & FCFS & 237.6 & 0 & $<0.1$ \\
+     &  &  & DMH & 95.1 & 59.97 & 164.55 \\
+    \midrule
+    \multirow{2}{*}{15} & \multirow{2}{*}{10} & \multirow{2}{*}{147} & FCFS & 225.3 & 0 & $<0.1$ \\
+     &  &  & DMH & 94.2 & 58.18 & 164.75 \\
+    \midrule
+    \multirow{2}{*}{16} & \multirow{2}{*}{1} & \multirow{2}{*}{147} & FCFS & 270.4 & 0 & $<0.1$ \\
+     &  &  & DMH & 100.5 & 62.85 & 167.70 \\
+    \midrule
+    \multirow{2}{*}{16} & \multirow{2}{*}{2} & \multirow{2}{*}{147} & FCFS & 249.0 & 0 & $<0.1$ \\
+     &  &  & DMH & 101.5 & 59.23 & 160.86 \\
+    \midrule
+    \multirow{2}{*}{16} & \multirow{2}{*}{3} & \multirow{2}{*}{147} & FCFS & 253.8 & 0 & $<0.1$ \\
+     &  &  & DMH & 99.7 & 60.71 & 144.92 \\
+    \midrule
+    \multirow{2}{*}{16} & \multirow{2}{*}{4} & \multirow{2}{*}{147} & FCFS & 258.6 & 0 & $<0.1$ \\
+     &  &  & DMH & 100.5 & 61.14 & 142 \\
+    \midrule
+    \multirow{2}{*}{16} & \multirow{2}{*}{5} & \multirow{2}{*}{147} & FCFS & 255.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 100.8 & 60.47 & 155.30 \\
+    \midrule
+    \multirow{2}{*}{16} & \multirow{2}{*}{6} & \multirow{2}{*}{147} & FCFS & 264.2 & 0 & $<0.1$ \\
+     &  &  & DMH & 99.7 & 62.29 & 160.52 \\
+    \midrule
+    \multirow{2}{*}{16} & \multirow{2}{*}{7} & \multirow{2}{*}{147} & FCFS & 251.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 97.7 & 61.21 & 162.97 \\
+    \midrule
+    \multirow{2}{*}{16} & \multirow{2}{*}{8} & \multirow{2}{*}{147} & FCFS & 276.8 & 0 & $<0.1$ \\
+     &  &  & DMH & 102.1 & 63.10 & 173.97 \\
+    \midrule
+    \multirow{2}{*}{16} & \multirow{2}{*}{9} & \multirow{2}{*}{147} & FCFS & 269.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 99.4 & 63.07 & 100.97 \\
+    \midrule
+    \multirow{2}{*}{16} & \multirow{2}{*}{10} & \multirow{2}{*}{147} & FCFS & 253.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 96.9 & 61.77 & 94.20 \\
+    \midrule
+    \multirow{2}{*}{22} & \multirow{2}{*}{1} & \multirow{2}{*}{331} & FCFS & 442.7 & 0 & $<0.1$ \\
+     &  &  & DMH & 182.2 & 58.85 & 668.69 \\
+    \midrule
+    \multirow{2}{*}{22} & \multirow{2}{*}{2} & \multirow{2}{*}{331} & FCFS & 417.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 187.0 & 55.18 & 738.88 \\
+    \midrule
+    \multirow{2}{*}{22} & \multirow{2}{*}{3} & \multirow{2}{*}{331} & FCFS & 419.3 & 0 & $<0.1$ \\
+     &  &  & DMH & 176.8 & 57.83 & 756.84 \\
+    \midrule
+    \multirow{2}{*}{22} & \multirow{2}{*}{4} & \multirow{2}{*}{331} & FCFS & 435.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 186.2 & 57.25 & 627.70 \\
+    \midrule
+    \multirow{2}{*}{22} & \multirow{2}{*}{5} & \multirow{2}{*}{331} & FCFS & 417.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 184.4 & 55.78 & 651.64 \\
+    \midrule
+    \multirow{2}{*}{22} & \multirow{2}{*}{6} & \multirow{2}{*}{331} & FCFS & 438.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 182.0 & 58.50 & 645.03 \\
+    \midrule
+    \multirow{2}{*}{22} & \multirow{2}{*}{7} & \multirow{2}{*}{331} & FCFS & 415.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 183.7 & 55.83 & 634.61 \\
+    \midrule
+    \multirow{2}{*}{22} & \multirow{2}{*}{8} & \multirow{2}{*}{331} & FCFS & 394.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 181.9 & 53.93 & 583.88 \\
+    \midrule
+    \multirow{2}{*}{22} & \multirow{2}{*}{9} & \multirow{2}{*}{331} & FCFS & 430.4 & 0 & $<0.1$ \\
+     &  &  & DMH & 189.2 & 56.04 & 562.80 \\
+    \midrule
+    \multirow{2}{*}{22} & \multirow{2}{*}{10} & \multirow{2}{*}{331} & FCFS & 435.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 187.2 & 57.04 & 561.80 \\
+    \midrule
+    \multirow{2}{*}{23} & \multirow{2}{*}{1} & \multirow{2}{*}{331} & FCFS & 503.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 201.2 & 60.01 & 574.14 \\
+    \midrule
+    \multirow{2}{*}{23} & \multirow{2}{*}{2} & \multirow{2}{*}{331} & FCFS & 500.3 & 0 & $<0.1$ \\
+     &  &  & DMH & 204.4 & 59.15 & 587.52 \\
+    \midrule
+    \multirow{2}{*}{23} & \multirow{2}{*}{3} & \multirow{2}{*}{331} & FCFS & 519.0 & 0 & $<0.1$ \\
+     &  &  & DMH & 205.0 & 60.50 & 577.14 \\
+    \midrule
+    \multirow{2}{*}{23} & \multirow{2}{*}{4} & \multirow{2}{*}{331} & FCFS & 503.0 & 0 & $<0.1$ \\
+     &  &  & DMH & 202.1 & 59.83 & 562.89 \\
+    \midrule
+    \multirow{2}{*}{23} & \multirow{2}{*}{5} & \multirow{2}{*}{331} & FCFS & 522.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 198.2 & 62.06 & 587.38 \\
+    \midrule
+    \multirow{2}{*}{23} & \multirow{2}{*}{6} & \multirow{2}{*}{331} & FCFS & 498.0 & 0 & $<0.1$ \\
+     &  &  & DMH & 200.5 & 59.73 & 581.50 \\
+    \midrule
+    \multirow{2}{*}{23} & \multirow{2}{*}{7} & \multirow{2}{*}{331} & FCFS & 502.0 & 0 & $<0.1$ \\
+     &  &  & DMH & 202.4 & 59.68 & 567.81 \\
+    \midrule
+    \multirow{2}{*}{23} & \multirow{2}{*}{8} & \multirow{2}{*}{331} & FCFS & 512.8 & 0 & $<0.1$ \\
+     &  &  & DMH & 205.6 & 59.91 & 576.72 \\
+    \midrule
+    \multirow{2}{*}{23} & \multirow{2}{*}{9} & \multirow{2}{*}{331} & FCFS & 519.6 & 0 & $<0.1$ \\
+     &  &  & DMH & 205.5 & 60.46 & 579.72 \\
+    \midrule
+    \multirow{2}{*}{23} & \multirow{2}{*}{10} & \multirow{2}{*}{331} & FCFS & 511.1 & 0 & $<0.1$ \\
+     &  &  & DMH & 203.9 & 60.11 & 576.89 \\
+    \midrule
+    \multirow{2}{*}{24} & \multirow{2}{*}{1} & \multirow{2}{*}{331} & FCFS & 530.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 209.7 & 60.46 & 592.94 \\
+    \midrule
+    \multirow{2}{*}{24} & \multirow{2}{*}{2} & \multirow{2}{*}{331} & FCFS & 551.8 & 0 & $<0.1$ \\
+     &  &  & DMH & 211.1 & 61.75 & 591.92 \\
+    \midrule
+    \multirow{2}{*}{24} & \multirow{2}{*}{3} & \multirow{2}{*}{331} & FCFS & 563.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 205.4 & 63.54 & 593.61 \\
+    \midrule
+    \multirow{2}{*}{24} & \multirow{2}{*}{4} & \multirow{2}{*}{331} & FCFS & 568.2 & 0 & $<0.1$ \\
+     &  &  & DMH & 212.4 & 62.62 & 585.20 \\
+    \midrule
+    \multirow{2}{*}{24} & \multirow{2}{*}{5} & \multirow{2}{*}{331} & FCFS & 543.7 & 0 & $<0.1$ \\
+     &  &  & DMH & 211.3 & 61.14 & 592.47 \\
+    \midrule
+    \multirow{2}{*}{24} & \multirow{2}{*}{6} & \multirow{2}{*}{331} & FCFS & 545.7 & 0 & $<0.1$ \\
+     &  &  & DMH & 206.5 & 62.15 & 589.56 \\
+    \midrule
+    \multirow{2}{*}{24} & \multirow{2}{*}{7} & \multirow{2}{*}{331} & FCFS & 530.0 & 0 & $<0.1$ \\
+     &  &  & DMH & 209.9 & 60.40 & 589.92 \\
+    \midrule
+    \multirow{2}{*}{24} & \multirow{2}{*}{8} & \multirow{2}{*}{331} & FCFS & 542.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 211.6 & 60.99 & 591.81 \\
+    \midrule
+    \multirow{2}{*}{24} & \multirow{2}{*}{9} & \multirow{2}{*}{331} & FCFS & 542.8 & 0 & $<0.1$ \\
+     &  &  & DMH & 217.2 & 59.98 & 594.41 \\
+    \midrule
+    \multirow{2}{*}{24} & \multirow{2}{*}{10} & \multirow{2}{*}{331} & FCFS & 558.8 & 0 & $<0.1$ \\
+     &  &  & DMH & 215.0 & 61.53 & 587.05 \\
+    \midrule
+    \multirow{2}{*}{25} & \multirow{2}{*}{1} & \multirow{2}{*}{331} & FCFS & 629.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 218.4 & 65.33 & 629.59 \\
+    \midrule
+    \multirow{2}{*}{25} & \multirow{2}{*}{2} & \multirow{2}{*}{331} & FCFS & 596.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 223.4 & 62.57 & 626.05 \\
+    \midrule
+    \multirow{2}{*}{25} & \multirow{2}{*}{3} & \multirow{2}{*}{331} & FCFS & 623.4 & 0 & $<0.1$ \\
+     &  &  & DMH & 226.0 & 63.76 & 638.56 \\
+    \midrule
+    \multirow{2}{*}{25} & \multirow{2}{*}{4} & \multirow{2}{*}{331} & FCFS & 621.2 & 0 & $<0.1$ \\
+     &  &  & DMH & 221.2 & 64.39 & 615.58 \\
+    \midrule
+    \multirow{2}{*}{25} & \multirow{2}{*}{5} & \multirow{2}{*}{331} & FCFS & 591.7 & 0 & $<0.1$ \\
+     &  &  & DMH & 222.9 & 62.33 & 635.42 \\
+    \midrule
+    \multirow{2}{*}{25} & \multirow{2}{*}{6} & \multirow{2}{*}{331} & FCFS & 616.6 & 0 & $<0.1$ \\
+     &  &  & DMH & 222.4 & 63.93 & 637.88 \\
+    \midrule
+    \multirow{2}{*}{25} & \multirow{2}{*}{7} & \multirow{2}{*}{331} & FCFS & 634.3 & 0 & $<0.1$ \\
+     &  &  & DMH & 221.5 & 65.07 & 625.80 \\
+    \midrule
+    \multirow{2}{*}{25} & \multirow{2}{*}{8} & \multirow{2}{*}{331} & FCFS & 623.3 & 0 & $<0.1$ \\
+     &  &  & DMH & 228.7 & 63.30 & 623.31 \\
+    \midrule
+    \multirow{2}{*}{25} & \multirow{2}{*}{9} & \multirow{2}{*}{331} & FCFS & 614.0 & 0 & $<0.1$ \\
+     &  &  & DMH & 224.3 & 63.47 & 639.08 \\
+    \midrule
+    \multirow{2}{*}{25} & \multirow{2}{*}{10} & \multirow{2}{*}{331} & FCFS & 631.6 & 0 & $<0.1$ \\
+     &  &  & DMH & 225.5 & 64.29 & 623.12 \\
+    \midrule
+    \multirow{2}{*}{26} & \multirow{2}{*}{1} & \multirow{2}{*}{331} & FCFS & 659.6 & 0 & $<0.1$ \\
+     &  &  & DMH & 227.1 & 65.58 & 656.11 \\
+    \midrule
+    \multirow{2}{*}{26} & \multirow{2}{*}{2} & \multirow{2}{*}{331} & FCFS & 629.0 & 0 & $<0.1$ \\
+     &  &  & DMH & 223.5 & 64.47 & 655.78 \\
+    \midrule
+    \multirow{2}{*}{26} & \multirow{2}{*}{3} & \multirow{2}{*}{331} & FCFS & 652.7 & 0 & $<0.1$ \\
+     &  &  & DMH & 223.0 & 65.84 & 647.09 \\
+    \midrule
+    \multirow{2}{*}{26} & \multirow{2}{*}{4} & \multirow{2}{*}{331} & FCFS & 653.5 & 0 & $<0.1$ \\
+     &  &  & DMH & 227.0 & 65.27 & 631.58 \\
+    \midrule
+    \multirow{2}{*}{26} & \multirow{2}{*}{5} & \multirow{2}{*}{331} & FCFS & 649.4 & 0 & $<0.1$ \\
+     &  &  & DMH & 230.4 & 64.52 & 658.61 \\
+    \midrule
+    \multirow{2}{*}{26} & \multirow{2}{*}{6} & \multirow{2}{*}{331} & FCFS & 664.0 & 0 & $<0.1$ \\
+     &  &  & DMH & 226.7 & 65.86 & 661.38 \\
+    \midrule
+    \multirow{2}{*}{26} & \multirow{2}{*}{7} & \multirow{2}{*}{331} & FCFS & 662.9 & 0 & $<0.1$ \\
+     &  &  & DMH & 230.9 & 65.16 & 656.36 \\
+    \midrule
+    \multirow{2}{*}{26} & \multirow{2}{*}{8} & \multirow{2}{*}{331} & FCFS & 639.7 & 0 & $<0.1$ \\
+     &  &  & DMH & 229.4 & 64.14 & 650.03 \\
+    \midrule
+    \multirow{2}{*}{26} & \multirow{2}{*}{9} & \multirow{2}{*}{331} & FCFS & 674.8 & 0 & $<0.1$ \\
+     &  &  & DMH & 232.7 & 65.52 & 659.06 \\
+    \midrule
+    \multirow{2}{*}{26} & \multirow{2}{*}{10} & \multirow{2}{*}{331} & FCFS & 651.6 & 0 & $<0.1$ \\
+     &  &  & DMH & 228.0 & 65.01 & 644.08 \\
+    \bottomrule
+  \end{tabularx}
+  \caption{SP3 energy savings of DMH relative to FCFS for each replication.}
+  \label{tab:SP3_vs_FCFS_backpropagation_all_replications}
+\end{table}

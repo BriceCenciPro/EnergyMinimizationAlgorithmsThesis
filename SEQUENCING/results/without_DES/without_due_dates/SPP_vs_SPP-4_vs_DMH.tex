@@ -1,0 +1,33 @@
+% Dans le préambule : \usepackage{multirow}
+\begin{table}[H]
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabularx}{\textwidth}{cXXrrr}
+    \toprule
+    \textbf{Instance} & \textbf{Number of totes} & \textbf{Method} & \textbf{Energy (Wh)} & \textbf{Energy gap with optimal (\%)} & \textbf{CPU time (s)} \\
+    \midrule
+    \multirow{3}{*}{1} & \multirow{3}{*}{8} & SPP & 7.2 & 0 & 3.00 \\
+     &  & SPP-4 & 7.3 & -0.93 & 1.96 \\
+     &  & DMH & 7.3 & -1.15 & 0.26 \\
+    \midrule
+    \multirow{3}{*}{2} & \multirow{3}{*}{12} & SPP & 9.2 & 0 & 20.77 \\
+     &  & SPP-4 & 9.3 & -0.61 & 13.30 \\
+     &  & DMH & 9.6 & -4.23 & 0.53 \\
+    \midrule
+    \multirow{3}{*}{3} & \multirow{3}{*}{16} & SPP & 11.5 & 0 & 71.90 \\
+     &  & SPP-4 & 11.5 & -0.54 & 50.52 \\
+     &  & DMH & 11.7 & -2.41 & 1.08 \\
+    \midrule
+    \multirow{3}{*}{4} & \multirow{3}{*}{20} & SPP & 13.8 & 0 & 133.50 \\
+     &  & SPP-4 & 13.9 & -0.57 & 113.46 \\
+     &  & DMH & 13.9 & -0.78 & 1.58 \\
+    \midrule
+    \multirow{3}{*}{5} & \multirow{3}{*}{24} & SPP & 15.7 & 0 & 225.51 \\
+     &  & SPP-4 & 15.8 & -0.83 & 197.43 \\
+     &  & DMH & 15.9 & -1.50 & 1.85 \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Mean energy consumption and gap to SPP for SPP-4 and DMH.}
+  \label{tab:SPP_vs_opt}
+\end{table}

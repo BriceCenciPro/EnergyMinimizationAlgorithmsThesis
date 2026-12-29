@@ -1,0 +1,21 @@
+\begin{table}[H]
+  \centering
+  \begin{tabularx}{\textwidth}{llrrrrrrrrr}
+    \toprule
+    \multirow{2}{*}{\textbf{Class}} & \multirow{2}{*}{\textbf{Method}} & \multicolumn{3}{c}{\textbf{CPU time (s)}} & \multicolumn{3}{c}{\textbf{Energy (Wh)}} & \multicolumn{3}{c}{\textbf{$\Delta$E (\%)}} \\
+    \cmidrule(lr){3-5} \cmidrule(lr){6-8} \cmidrule(lr){9-11}
+     &  & \textbf{Mean} & \textbf{Min} & \textbf{Max} & \textbf{Mean} & \textbf{Min} & \textbf{Max} & \textbf{Mean} & \textbf{Min} & \textbf{Max} \\
+    \midrule
+    \multirow{2}{*}{Small} & FCFS & 0.01 & $<0.01$ & 0.03 & 73.00 & 15.67 & 168.78 & \multirow{2}{*}{17.43} & \multirow{2}{*}{12.23} & \multirow{2}{*}{24.03} \\
+     & SP1 & 0.44 & 0.38 & 0.54 & 62.04 & 11.91 & 148.15 &  &  &  \\
+    \midrule
+    \multirow{2}{*}{Medium} & FCFS & 0.03 & 0.02 & 0.05 & 464.37 & 153.76 & 1072.81 & \multirow{2}{*}{15.69} & \multirow{2}{*}{11.50} & \multirow{2}{*}{21.83} \\
+     & SP1 & 1.14 & 0.93 & 1.60 & 399.80 & 120.19 & 949.41 &  &  &  \\
+    \midrule
+    \multirow{2}{*}{Large} & FCFS & 0.06 & 0.05 & 0.08 & 1378.57 & 486.69 & 3304.15 & \multirow{2}{*}{14.70} & \multirow{2}{*}{11.78} & \multirow{2}{*}{21.05} \\
+     & SP1 & 2.65 & 1.88 & 3.22 & 1187.29 & 384.27 & 2827.14 &  &  &  \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Mean, minimum and maximum energy, energy savings ($\Delta$E) and CPU time per instance class for FCFS and SP1.}
+  \label{tab:SP1_vs_FCFS_classes}
+\end{table}

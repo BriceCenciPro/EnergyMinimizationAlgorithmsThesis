@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61.0", "pybind11>=2.12"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Blossom"
+version = "1.0.0"
+description = "Wrapper Python pour l'algorithme Blossom V de Kolmogorov"
+requires-python = ">=3.10"
+dependencies = [
+    "pybind11>=2.12",
+]

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mypackage"
+version = "0.1.0"
+description = "Package contenant toutes fonctions et classes pour resoudre le probleme de sequencement"
+authors = [
+  { name="Brice Cenci", email="bricecenci@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+
+dependencies = [
+    "docplex>=2.31.254",
+    "matplotlib>=3.10.8",
+    "networkx>=3.4.2",
+    "numpy>=2.2.6",
+    "pandas>=2.3.3",
+    "scipy>=1.15.0",
+    "pymoo>=0.6.1.6",
+    "tqdm>=4.67.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["mypackage*"]

@@ -1,0 +1,4 @@
+SEQUENCING\.venv\
+SEQUENCING\__pycache__\
+SEQUENCING\*.pyc
+SEQUENCING\.pytest_cache\

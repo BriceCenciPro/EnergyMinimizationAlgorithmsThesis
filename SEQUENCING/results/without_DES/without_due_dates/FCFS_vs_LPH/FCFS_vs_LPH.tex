@@ -1,0 +1,22 @@
+% Requires \usepackage{graphicx} and \usepackage{multirow}
+\begin{table}[htbp]
+\centering
+\resizebox{8.4cm}{!}{%
+\begin{tabular}{llrrr}
+\hline
+\multirow{2}{*}{Instance} & \multirow{2}{*}{Method} & CPU time (s) & Energy consumption (Wh) & $\Delta E$ (\%) \\
+\hline
+\multirow{2}{*}{Small} & FCFS & 0.2 & 184.6 & -- \\
+ & LPH & 15.8 & 131.4 & 28.9 \\
+\hline
+\multirow{2}{*}{Medium} & FCFS & 0.8 & 1259.1 & -- \\
+ & LPH & 329.3 & 918.1 & 27.5 \\
+\hline
+\multirow{2}{*}{Large} & FCFS & 1.6 & 3907.8 & -- \\
+ & LPH & 2150.8 & 2925.9 & 25.9 \\
+\hline
+\end{tabular}
+}
+\caption{FCFS and LPH results averaged over replications. Energy savings are positive when LPH uses less energy.}
+\label{tab:fcfs-lph-without-due-dates}
+\end{table}
